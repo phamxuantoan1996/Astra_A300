@@ -1,0 +1,31 @@
+{
+  "mission_type":false,
+  "mission_code":123456,
+  "mission_details":[
+    {
+      "action_name":"navigation",
+      "target_point":"LM3"
+    },
+    {
+      "action_name":"pick",
+      "point_out1":"LM17",
+      "point_out2":"LM17",
+      "point_in":"LM1",
+      "qr_code": 332211
+    },
+    {
+      "action_name":"navigation",
+      "target_point":"LM6"
+    },
+    {
+      "action_name":"put",
+      "point_out1":"LM17",
+      "point_out2":"LM17",
+      "point_in":"LM1"
+    },
+    {
+      "action_name":"navigation",
+      "target_point":"LM3"
+    }
+  ]
+}
